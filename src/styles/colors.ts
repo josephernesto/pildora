@@ -1,0 +1,16 @@
+﻿export const COLORS = {
+  background: "#FFF7FA",
+  primary: "#E75480",
+  secondary: "#B388EB",
+  taken: "#4CAF50",
+  missed: "#E53935",
+  late: "#FBC02D",
+  period: "#90CAF9",
+  ovulation: "#CE93D8",
+  luteal: "#F8BBD0",
+  rest: "#D1C4E9",
+  textPrimary: "#2D2D2D",
+  textSecondary: "#666666",
+  card: "#FFFFFF",
+  border: "#F1D9E2",
+};

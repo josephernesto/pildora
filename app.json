@@ -1,16 +1,25 @@
-{
+﻿{
   "expo": {
-    "name": "pildora",
+    "name": "Amor",
     "slug": "pildora",
     "version": "1.0.0",
+    "scheme": "pildora",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
-    "newArchEnabled": true,
+    "plugins": [
+      "expo-router",
+      [
+        "expo-notifications",
+        {
+          "sounds": ["./assets/sounds/pill_alarm.wav"]
+        }
+      ]
+    ],
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#FFF7FA"
     },
     "ios": {
       "supportsTablet": true
@@ -18,13 +27,26 @@
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#FFF7FA"
       },
-      "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "permissions": [
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.SCHEDULE_EXACT_ALARM",
+        "android.permission.VIBRATE"
+      ],
+      "package": "com.personal.pildora",
+      "edgeToEdgeEnabled": false
+    },
+    "notification": {
+      "icon": "./assets/icon.png",
+      "color": "#E75480",
+      "sounds": ["./assets/sounds/pill_alarm.wav"]
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "experiments": {
+      "typedRoutes": false
     }
   }
 }
